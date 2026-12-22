@@ -2,14 +2,14 @@
 
 ### 🚀 Robotics, Autonomous Systems & Embedded IoT Engineer
 
-I am an Electrical & Electronic Engineering (EEE) undergraduate and R&D engineer specializing in **autonomous mobile robots (AMR), aerospace telemetry (CanSat), embedded firmware (STM32/ESP32), and commercial IoT hardware**. I serve as the Co-Founder & CTO at **ARIoT Technologies** and conduct research in autonomous robotics and embedded systems.
+I am an Electrical & Electronic Engineering (EEE) undergraduate and R&D engineer specializing in **autonomous mobile robots (AMR), aerospace telemetry (CanSat), embedded firmware (ESP32/Arduino), and commercial IoT hardware**. I serve as the Co-Founder & CTO at **ARIoT Technologies** and conduct research in autonomous robotics and embedded systems.
 
 ---
 
 ### 🔧 Technical Stack & Engineering Tools
 
 - **Robotics & Autonomy:** ROS 2, SLAM, Nav2, LiDAR Integration, Sensor Fusion, Gazebo
-- **Embedded Systems & SoCs:** STM32, ESP32/ESP8266, Arduino, Raspberry Pi 4, Rockchip (RK3588 AI SoC)
+- **Embedded Systems & SoCs:** ESP32/ESP8266, Arduino, Raspberry Pi 4
 - **Hardware & Power Electronics:** Custom PCB Design, BMS Troubleshooting, 24V LiFePO4 Power Delivery Systems
 - **Programming & Environment:** C/C++, Python, Linux (Ubuntu), Bash, Git
 
@@ -27,7 +27,7 @@ I am an Electrical & Electronic Engineering (EEE) undergraduate and R&D engineer
 ### 📂 Featured Projects & Repositories
 
 * 🧹 **[Autonomous Floor Cleaning Robot (ROS 2)](https://github.com/prince4331/autonomous-cleaning-robot-ros2)** – *ROS 2 Humble workspace with SLAM Toolbox, Nav2, an Arduino Mega sensor bridge, SLLIDAR A1M8 and a React control dashboard.*
-* 🤖 **Autonomous Robotics Workspace (`ariot_ws`)** – *ROS 2 navigation stack, LiDAR SLAM, and STM32 motor control firmware for autonomous ground vehicles (Private R&D Repo — Public documentation coming soon).*
+* 🤖 **Autonomous Robotics Workspace (`ariot_ws`)** – *ROS 2 navigation stack, LiDAR SLAM, and low-level motor control firmware for autonomous ground vehicles (Private R&D Repo — Public documentation coming soon).*
 * 🛰️ **[CanSat Telemetry & Avionics](https://github.com/prince4331/arduino-iot-projects/tree/main/cansat-telemetry)** – *Telemetry prototype for real-time atmospheric sensor fusion and ground station communication.*
 * 📡 **[CanSat nRF24 Link Test](https://github.com/prince4331/cansat-nrf24-link-test)** – *ESP32 + nRF24L01 SPI bring-up and diagnostic for the CanSat radio telemetry link (PlatformIO).*
 * 🔥 **ARIoT Smart Gas Detector** – *IoT smart kitchen gas detection hardware and alerting system (commercial product, private repo).*
