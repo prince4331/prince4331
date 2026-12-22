@@ -18,7 +18,7 @@ I am an Electrical & Electronic Engineering (EEE) undergraduate and R&D engineer
 ### 🏆 Key Engineering Highlights & Achievements
 
 - 🛰️ **International CanSat Competition (USA):** Former Electrical Team Lead — Secured **7th Place Globally (2025)** with *Team Ascend* & **11th Place Globally (2024)** with *Team Astro*. Directed avionics hardware design, sensor integration, telemetry, and power distribution.
-- 🤖 **[Autonomous Floor Cleaning Robot](https://github.com/prince4331/autonomous-cleaning-robot-ros2):** Engineered an industry-grade AMR utilizing **ROS 2, LiDAR, a Raspberry Pi 4 as the main computer and an ESP32 as the low-level controller**, powered by a custom 24V LiFePO4 battery system *(Top Capstone Project Honors)*.
+- 🤖 **[Autonomous Floor Cleaning Robot](https://github.com/prince4331/autonomous-cleaning-robot-ros2):** Engineered an industry-grade AMR utilizing **ROS 2, LiDAR, a Raspberry Pi 4 as the main computer and an Arduino Mega as the low-level controller**, powered by a custom 24V LiFePO4 battery system *(Top Capstone Project Honors)*.
 - 🔥 **Commercial IoT Hardware (ARIoT Technologies):** Developing a commercial smart kitchen gas detection device and custom IoT cloud backend infrastructure.
 - 📄 **Academic Research:** Co-authored 3 conference/symposium research papers focusing on IoT systems, precision agriculture, and sustainable technologies.
 
