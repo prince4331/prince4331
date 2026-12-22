@@ -27,9 +27,9 @@ I am an Electrical & Electronic Engineering (EEE) undergraduate and R&D engineer
 ### 📂 Featured Projects & Repositories
 
 * 🤖 **Autonomous Robotics Workspace (`ariot_ws`)** – *ROS 2 navigation stack, LiDAR SLAM, and STM32 motor control firmware for autonomous ground vehicles (Private R&D Repo — Public documentation coming soon).*
-* 🛰️ **[CanSat Telemetry & Avionics](https://github.com/prince4331/arduino-cansat-telemetry)** – *Telemetry prototype for real-time atmospheric sensor fusion and ground station communication.*
+* 🛰️ **[CanSat Telemetry & Avionics](https://github.com/prince4331/arduino-iot-projects/tree/main/cansat-telemetry)** – *Telemetry prototype for real-time atmospheric sensor fusion and ground station communication.*
 * 🔥 **[ARIoT Smart Gas Detector](https://github.com/prince4331/Ariot-gas-detector)** – *IoT smart kitchen gas detection hardware and alerting system.*
-* 🌾 **[Precision Agriculture Crop Monitor](https://github.com/prince4331/arduino-crop-health-monitor)** – *Multi-sensor IoT node for environmental and soil telemetry.*
+* 🌾 **[Precision Agriculture Crop Monitor](https://github.com/prince4331/arduino-iot-projects/tree/main/crop-health-monitor)** – *Multi-sensor IoT node for environmental and soil telemetry.*
 * 🔬 **[EAR-Lab (Electronics & Robotics)](https://github.com/prince4331/ear-lab)** – *Hardware prototyping, microcontroller experiments, and robotics lab projects.*
 
 ---
