@@ -29,7 +29,6 @@ I am an Electrical & Electronic Engineering (EEE) undergraduate and R&D engineer
 * 📡 **[CanSat nRF24 Link Test](https://github.com/prince4331/cansat-nrf24-link-test)** – *ESP32 + nRF24L01 SPI bring-up and diagnostic for the CanSat radio telemetry link (PlatformIO).*
 * 🌾 **[Precision Agriculture Crop Monitor](https://github.com/prince4331/arduino-iot-projects/tree/main/crop-health-monitor)** – *Multi-sensor IoT node for environmental and soil telemetry.*
 * 🔐 **[IoT Smart Door Lock](https://github.com/prince4331/smart-door-lock)** – *ESP32 lock controller with an ESP32-CAM companion, MQTT messaging, alerts and an authenticated web dashboard.*
-* 📚 **[Circuit to Orbit](https://github.com/prince4331/circuit-to-orbit)** – *Hardware engineering tutorial site built with Next.js and MDX, with full-text search and GitHub Pages deployment.*
 * 🧾 **[Invoice & Inventory Manager](https://github.com/prince4331/invoice-inventory-manager)** – *Full-stack Next.js, TypeScript and PostgreSQL app for invoices, delivery challans, customer ledgers, stock and A4 PDF export.*
 
 ---
